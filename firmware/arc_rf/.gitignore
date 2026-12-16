@@ -1,0 +1,4 @@
+/.pio/
+/sdkconfig.xiao_esp32s3
+/sdkconfig.xiao_esp32s3.old
+/__pycache__/
